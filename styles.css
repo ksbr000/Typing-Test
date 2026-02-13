@@ -1,0 +1,270 @@
+:root
+{
+    --primary-color:#1E2328;/*background*/
+    --secondary-color:#2A2E34;/*containers, cards*/
+    --tertiary-color: #3B3F46;/*borders, surfaces*/
+    --accent-two:#F5B301;/*main buttons, highlights*/
+    --accent-one:#FED053;/*secondary highlights. hover states*/
+    --text-primary:white;
+    /* # */
+}
+body{
+    background-color: var(--primary-color);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: "Poppins", sans-serif;
+    position: relative;
+}
+
+.main-container
+{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 100vh;
+    align-items: center;
+}
+
+header
+{
+    color: white;
+    font-size: 80px;
+    font-weight: 500;
+}
+
+.test-type-toolbar
+{
+    border: var(--tertiary-color) solid;
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 12px;
+    background-color: var(--secondary-color);
+    width: 50%;
+}
+
+.words
+{
+    display: none;
+}
+
+.type-options button
+{
+    background-color: transparent;
+    color: var(--text-primary);
+    border: transparent;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 300ms;
+
+}
+
+.test-type button
+{
+    background-color: transparent;
+    color: var(--text-primary);
+    border: transparent;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 300ms;
+
+}
+.test-type button:hover
+{
+    color: var(--accent-one);
+    background-color: var(--tertiary-color);
+}
+.type-options button:hover
+{
+    color: var(--accent-one);
+    background-color: var(--tertiary-color);
+}
+
+.test-actions button
+{
+    background-color: var(--tertiary-color);
+    color: var(--text-primary);
+    border: transparent;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 300ms;
+}
+.test-container
+{
+    position: relative;
+    /* border: var(--accent-one) solid; */
+    height: 300px;
+    padding: 20px;
+    width: 900px;
+    font-family: "Poppins", sans-serif;
+
+}
+textarea
+{
+    position: absolute;
+    z-index: 9997;
+    background-color: transparent;
+    color: transparent;
+    height: 300px;
+    width: 900px;
+    resize: none;
+    outline: none;
+    border-radius: 12px;
+    padding: 20px;
+    /* border: var(--tertiary-color) solid; */
+    /* border: blue solid; */
+    font-family: "Poppins", sans-serif;
+    font-size: large;
+    top: 0%;
+    left: 0%;
+    caret-color: #FED053;
+    caret-shape:bar;
+
+}
+
+.test-actions button:hover
+{
+    color: var(--accent-one);
+    background-color: var(--secondary-color);
+}
+
+
+
+.test-container p{
+    position: absolute;
+    z-index: 9995;
+    color: rgba(255, 255, 255, 0.479);
+    /* border: red solid; */
+    background-color: transparent;
+    height: 300px;
+    width: 900px;
+    border-radius: 12px;
+    padding: 20px;
+    /* border: var(--tertiary-color) solid; */
+    font-size: large;
+    top: -5.1%;
+    left: 0.1%;
+}
+
+#userInput
+{
+    position: absolute;
+    z-index: 9996;
+    color: var(--accent-one);
+    /* border: red solid; */
+    background-color: transparent;
+    height: 300px;
+    width: 900px;
+    border-radius: 12px;
+    padding: 20px;
+    /* border: var(--tertiary-color) solid; */
+    font-size: large;
+    top: -5.1%;
+    left: 0.1%;
+}
+
+.test-type button.active,.type-options button.active
+
+{
+    color: var(--accent-one);
+    background-color: var(--tertiary-color);
+}
+
+
+.overlay
+{
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: none;
+}
+
+.modal-container
+{
+    position: absolute;
+    top: 42%;
+    left: 50%;
+    translate: -50% -50%;
+    border: var(--tertiary-color) solid;
+    height: 300px;
+    width: 600px;
+    border-radius: 12px;
+    background-color: var(--secondary-color);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+    z-index: 9998;
+}
+
+.score
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.score .digit
+{
+    font-size: 100px;
+    color: var(--accent-one);
+    margin: 0;
+}
+
+.score .score-title
+{
+    font-size: 50px;
+    color: var(--accent-one);
+    margin: 0;
+}
+
+.modal-container button
+{
+    position: absolute;
+    bottom:5% ;
+    border: none;
+    background-color: var(--accent-two);
+    border-radius: 4px;
+    padding: 5px;
+    cursor: pointer;
+    z-index: 9999;
+}
+
+.modal-container > button:hover
+{
+    background-color: var(--accent-one);
+}
+
+
+.error
+{
+    color: rgb(247, 86, 86);
+}
+
+.test-type-toolbar p{
+    margin: 0;
+    margin-top: 5px;
+    color: var(--accent-one);
+}
+
+.correct
+{
+    color: var(--accent-one);
+}
+
+.wrong 
+{
+    color: red;
+}
+
+span
+{
+    color: red;
+}
